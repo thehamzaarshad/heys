@@ -1,1 +1,6 @@
-{ "title": "New page", "description": "", "sections": [] }
+{
+  "title": "Demo Page",
+  "description": "Naye page system ka test",
+  "design": "default",
+  "sections": [{ "heading": "Salam", "text": "Ye content content/pages/demo.json se aa raha hai." }]
+}
